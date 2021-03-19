@@ -9,7 +9,7 @@ When you are ready to update the timeline on the website, make a copy of your sp
 
 To create the data file, select the "Export Data" menu item in Google Sheets (should be last menu item), then "Export JSON data for this sheet." A script will run in the background that converts the Google spreadsheet into the JSON (Javascript Object Notation) format. A pop-up will appear with a preview of the data. Click "Download" to download the file. 
 
-Email this file to Anjali. 
+Email this file to AT. 
 
 # For AT
 
