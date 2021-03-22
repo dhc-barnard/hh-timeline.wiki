@@ -31,7 +31,7 @@ If this is the first time you are setting up the custom timeline, complete the s
 ## Switching Data Sources
 1. Log in to WordPress and enter the Dashboard.
 1. Download the ``timeline.html`` file. 
-1. Open this file with a plain text editor (e.g. Sublime Text Editor, Atom, **asd**). 
+1. Open this file with a [plain text editor](https://www.w3schools.com/html/html_editors.asp). Do NOT use Word or Docs to open or edit this file because it will add formatting that will break the code.  
 1. Find the line in the code where the timeline is created: 
 ```
     timeline = new TL.Timeline('timeline',
@@ -42,6 +42,18 @@ If this is the first time you are setting up the custom timeline, complete the s
     1. IMPORTANT: Do not use the link that ends in ``/edit`` as this will give anyone access to edit your data file. 
 1. Save your file ensuring that the file name remains ``timeline.html``.
 1. Follow the directions for [Replacing a data or script file](#replacing-a-data-or-script-file).   
+
+## Switching Script Sources
+
+The site is currently using a local copy of a javascript file to load the timeline in order to provide custom text on the loading screen. Eventually, you will need to replace references to this script with KnightLab's updated script.
+
+1. Log in to WordPress and enter the Dashboard.
+1. Download the ``timeline.html`` file. 
+1. Open this file with a [plain text editor](https://www.w3schools.com/html/html_editors.asp). Do NOT use Word or Docs to open or edit this file because it will add formatting that will break the code. 
+1. Find the line(s) in the code near the top where the javascript file is loaded: ``<script src="urltosource"></script>`` .
+1. Replace the source (i.e. "src") url with either the url to the script file or the link to KnightLab's script file (e.g. ``<script src="https://cdn.knightlab.com/libs/timeline3/latest/js/timeline.js"></script>``).
+1. Save your file ensuring that the file name remains ``timeline.html``.
+1. Follow the directions for [Replacing a data or script file](#replacing-a-data-or-script-file). 
 
 ## Replacing a data or script file
 Login to WordPress and enter the Dashboard.
@@ -65,7 +77,7 @@ You only need to to complete these steps once to set up WordPress for your custo
     1. Install and Activate the plugin.
     1. In your list of Plugins, find "File Upload Types" and select "Settings."
     1. In the search box, type "JSON" or scroll through the list to find "JSON." Check the box to enable uploads of the JSON file type. Save settings.
-1. To  **add custom scripts to site**, go to Settings > Media > Add New and upload the ``timeline.html``, ``timeline.js``,  and ``covid-style.css`` files. 
+1. To  **add custom scripts to site**, go to Settings > Media > Add New and upload the ``timeline.html``, ``timeline.js``,  and ``custom.css`` files. 
     1. If you plan to use a local data file, also add ``covid.json``. 
     1. To ensure that the data file was uploaded to the correct url, click on "Edit" and verify that File URL is set to ``https://yoursite.org/wp-content/uploads/filename`` where filename is the full name of the file, including the file extension. 
 
