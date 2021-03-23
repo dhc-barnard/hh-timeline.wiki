@@ -80,6 +80,9 @@ You only need to to complete these steps once to set up WordPress for your custo
 1. To  **add custom timeline to site**, go to Media > Add New and upload the ``timeline.html`` file. 
     1. If you plan to use a local data file, also add ``covid.json``. 
     1. To ensure that the data file was uploaded to the correct url, click on "Edit" and verify that File URL is set to ``https://yoursite.org/wp-content/uploads/filename`` where filename is the full name of the file, including the file extension. 
+    1. To **embed the timeline**, edit the page and navigate to where you want the timeline to appear. Add the following html:
+``<iframe src='https://www.url-to-your-site/wp-content/uploads/timeline.html' width='600' height='600' frameborder='0'></iframe>``
+Adjust width and height as desired. 
 
 ## Making Changes to the Number of Groups
 
