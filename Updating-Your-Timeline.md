@@ -30,7 +30,7 @@ If this is the first time you are setting up the custom timeline, complete the s
 
 ## Switching Data Sources
 1. Log in to WordPress and enter the Dashboard.
-1. Download the ``timeline.html`` file from this [repository](https://github.com/dhc-barnard/hh-timeline). 
+1. Download the most current version of ``timeline.html`` from this [repository](https://github.com/dhc-barnard/hh-timeline). The easiest way to do this is to visit the [raw file](https://raw.githubusercontent.com/dhc-barnard/hh-timeline/main/timeline.html). Then right-click and select "Save As."
 1. Open this file with a [plain text editor](https://www.w3schools.com/html/html_editors.asp). Do NOT use Word or Docs to open or edit this file because it will add formatting that will break the code.  
 1. Find the line in the code where the timeline is created: 
 ```
@@ -48,7 +48,7 @@ If this is the first time you are setting up the custom timeline, complete the s
 The site is currently using a local copy of a javascript file to load the timeline in order to provide custom text on the loading screen. Eventually, you will need to replace references to this script with KnightLab's updated script.
 
 1. Log in to WordPress and enter the Dashboard.
-1. Download the ``timeline.html`` file from this [repository](https://github.com/dhc-barnard/hh-timeline). 
+1. Download the most current version of ``timeline.html`` from this [repository](https://github.com/dhc-barnard/hh-timeline). The easiest way to do this is to visit the [raw file](https://raw.githubusercontent.com/dhc-barnard/hh-timeline/main/timeline.html). Then right-click and select "Save As." 
 1. Open this file with a [plain text editor](https://www.w3schools.com/html/html_editors.asp). Do NOT use Word or Docs to open or edit this file because it will add formatting that will break the code. 
 1. Find the line(s) in the code near the top where the javascript file is loaded: ``<script src="urltosource"></script>`` .
 1. Replace the source (i.e. "src") url with either the url to the script file or the link to KnightLab's script file (e.g. ``<script src="https://cdn.knightlab.com/libs/timeline3/latest/js/timeline.js"></script>``).
@@ -78,7 +78,7 @@ You only need to to complete these steps once to set up WordPress for your custo
     1. In your list of Plugins, find "File Upload Types" and select "Settings."
     1. Scroll to the bottom of the screen where it says "Add custom file types." For file type add ``JSON``, for MIME type add ``text/plain``, and for extension write ``.json``. Save settings.
 1. To  **add custom timeline to site**,
-    1. Download the ``timeline.html`` file from this [repository](https://github.com/dhc-barnard/hh-timeline). 
+    1. Download the most current version of ``timeline.html`` from this [repository](https://github.com/dhc-barnard/hh-timeline). The easiest way to do this is to visit the [raw file](https://raw.githubusercontent.com/dhc-barnard/hh-timeline/main/timeline.html). Then right-click and select "Save As."
     1. In WordPress, go to Media > Add New and upload the ``timeline.html`` file. 
     1. If you plan to use a local data file, also add ``covid.json``. 
     1. To ensure that the data file was uploaded to the correct url, click on "Edit" and verify that File URL is set to ``https://yoursite.org/wp-content/uploads/filename`` where filename is the full name of the file, including the file extension. 
