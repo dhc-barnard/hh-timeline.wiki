@@ -76,7 +76,7 @@ You only need to to complete these steps once to set up WordPress for your custo
 1. To **install plugin to allow uploads of JSON files**, go to Plugins > Add New. In the search box, search for "[File Upload Types by WPForms](https://wordpress.org/plugins/file-upload-types/)." 
     1. Install and Activate the plugin.
     1. In your list of Plugins, find "File Upload Types" and select "Settings."
-    1. In the search box, type "JSON" or scroll through the list to find "JSON." Check the box to enable uploads of the JSON file type. Save settings.
+    1. Scroll to the bottom of the screen where it says "Add custom file types." For file type add ``JSON``, for MIME type add ``text/plain``, and for extension write ``.json``. Save settings.
 1. To  **add custom timeline to site**, go to Media > Add New and upload the ``timeline.html`` file. 
     1. If you plan to use a local data file, also add ``covid.json``. 
     1. To ensure that the data file was uploaded to the correct url, click on "Edit" and verify that File URL is set to ``https://yoursite.org/wp-content/uploads/filename`` where filename is the full name of the file, including the file extension. 
