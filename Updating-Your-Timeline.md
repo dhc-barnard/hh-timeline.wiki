@@ -29,19 +29,18 @@ To increase the permanence of the links and images you use in the timeline:
 If this is the first time you are setting up the custom timeline, complete the steps in [Prepare WordPress](#prepare-wordpress) first. Otherwise, proceed with the following steps.
 
 ## Switching Data Sources
-1. Log in to WordPress and enter the Dashboard.
-2. Download the most current version of ``timeline.html`` from this [repository](https://github.com/dhc-barnard/hh-timeline). The easiest way to do this is to visit the [raw file](https://raw.githubusercontent.com/dhc-barnard/hh-timeline/main/timeline.html). Then right-click and select "Save As."
-3. Open this file with a [plain text editor](https://www.w3schools.com/html/html_editors.asp). Do NOT use Word or Docs to open or edit this file because it will add formatting that will break the code.  
-4. Find the line in the code where the timeline is created: 
+1. Download the most current version of ``timeline.html`` from this [repository](https://github.com/dhc-barnard/hh-timeline). The easiest way to do this is to visit the [raw file](https://raw.githubusercontent.com/dhc-barnard/hh-timeline/main/timeline.html). Then right-click and select "Save As."
+2. Open this file with a [plain text editor](https://www.w3schools.com/html/html_editors.asp). Do NOT use Word or Docs to open or edit this file because it will add formatting that will break the code.  
+3. Find the line in the code where the timeline is created: 
 ```
     timeline = new TL.Timeline('timeline',
           'https://docs.google.com/spreadsheets/d/lotsoflettersandnumbers/pubhtml', options);
 ``` 
-5. Replace the url with either the url to the data file (e.g. ``"https://website.org/wp-uploads/data.json"``) or the link to the public url for you Google spreadsheet. 
+4. Replace the url with either the url to the data file (e.g. ``"https://website.org/wp-uploads/data.json"``) or the link to the public url for you Google spreadsheet. 
     1. To get the public url of your Google spreadsheet go to File > Publish to the Web. Then copy the link provided, which ends in ``.../pubhtml``.
     1. IMPORTANT: Do not use the link that ends in ``/edit`` as this will give anyone access to edit your data file. 
-6. Save your file ensuring that the file name remains ``timeline.html``.
-7. Follow the directions for [Replacing a data or script file](#replacing-a-data-or-script-file).   
+5. Save your file ensuring that the file name remains ``timeline.html``.
+6. Follow the directions for [Replacing a data or script file](#replacing-a-data-or-script-file).   
 
 ## Switching Script Sources
 
